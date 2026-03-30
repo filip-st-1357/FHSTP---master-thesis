@@ -9,12 +9,12 @@
 \usepackage{fontspec}
 % Use the FH recommended font
 \setmainfont{helvetica_neue_lt_std}[
-    Extension = .otf ,
-    Path = fonts/helvetica_neue_lt_std/ ,
-    UprightFont = *-roman ,
-    BoldFont = *-bold ,
-    ItalicFont = *-italic ,
-    BoldItalicFont = *-bold-italic ,
+Extension = .otf ,
+Path = fonts/helvetica_neue_lt_std/ ,
+UprightFont = *-roman ,
+BoldFont = *-bold ,
+ItalicFont = *-italic ,
+BoldItalicFont = *-bold-italic ,
 ]
 
 % LANGUAGES
@@ -26,7 +26,7 @@
 
 
 % Commands and other Latex3 functionality
-% \usepackage{xifthen}
+% \usepackage{xifthen}\textsf{}
 \usepackage{xparse}
 
 
@@ -168,15 +168,15 @@
 %\usepackage[outputdir=out]{minted}
 \usepackage{minted}
 \setminted{
-    linenos,
-    numbersep=5pt,
-    xleftmargin=4ex,
-    python3=true,
-    frame=lines,
-    framesep=2mm,
-    %baselinestretch=1.2,
-    bgcolor=gray!5,
-    breaklines=true,
+	linenos,
+	numbersep=5pt,
+	xleftmargin=4ex,
+	python3=true,
+	frame=lines,
+	framesep=2mm,
+	%baselinestretch=1.2,
+	bgcolor=gray!5,
+	breaklines=true,
 }
 
 
@@ -205,13 +205,13 @@
 % HYPERSETUP
 \makeatletter
 \hypersetup{
-   pdftitle={\@thesisTitle},
-   pdfauthor={\@thesisAuthor},
-   pdfsubject={\@thesisType},
-   pdflang={eng},
-%   bookmarks=true,
-   bookmarksnumbered=true,
-   breaklinks=true
+	pdftitle={\@thesisTitle},
+	pdfauthor={\@thesisAuthor},
+	pdfsubject={\@thesisType},
+	pdflang={eng},
+	%   bookmarks=true,
+	bookmarksnumbered=true,
+	breaklinks=true
 }
 \makeatother
 
@@ -233,86 +233,86 @@
 
 % BEGIN DOCUMENT
 \begin{document}
-
-\frontmatter
-
-%\layout
-
-\maketitle
-
-\clearpage
-
-% Import the german or english declaration based on the language.
-\ifcurrentbaselanguage{German}{
-    \input{static/0_erklaerung}
-}{}
-\ifcurrentbaselanguage{English}{
-    \input{static/0_declaration}
-}{}
-
-\clearpage
-
-% Import both abstracts the german and english one.
-% If you do not want both versions, comment out one of it.
-% If you can speak both languages then write both.
-\input{user_data/0_1_abstract_de}
-
-\input{user_data/0_2_abstract_en}
-
-\clearpage
-
-\tableofcontents
-
-\clearpage
-
-\mainmatter
-
-% Include the user_data files.
-% If you need more files include them here.
-\input{user_data/1_introduction}
-\input{user_data/2_background}
-\input{user_data/3_relatedwork}
-% We could also put the background here!
-%\input{user_data/2_background}
-\input{user_data/4_methodology}
-\input{user_data/5_approach}
-\input{user_data/6_results}
-\input{user_data/7_discussion}
-% We could also put the related work here!
-%\input{user_data/3_relatedwork}
-\input{user_data/8_conclusion}
-\input{user_data/9_futurework}
-
-% Include the list of figures, tables and listings.
-\clearpage
-\listoffigures
-\addcontentsline{toc}{chapter}{\listfigurename}
-
-\clearpage
-\listoftables
-\addcontentsline{toc}{chapter}{\listtablename}
-
-\clearpage
-\listoflistings
-
-% Include the glossary.
-% If you do not want it comment it out here.
-\clearpage
-\glsaddall
-\printglossary[style=super,type=\acronymtype]
-
-% Include the bibliography.
-\printbibliography[heading=bibintoc]
-
-%\backmatter
-
-% If there is no appendix comment out the following lines
-\appendix
-\input{user_data/a_appendix_style}
-\input{user_data/b_appendix_languages}
-\input{user_data/c_appendix_latex}
-\input{user_data/d_appendix_presentation}
-\input{user_data/e_appendix_expose}
-
+	
+	\frontmatter
+	
+	%\layout
+	
+	\maketitle
+	
+	\clearpage
+	
+	% Import the german or english declaration based on the language.
+	\ifcurrentbaselanguage{German}{
+		\input{static/0_erklaerung}
+	}{}
+	\ifcurrentbaselanguage{English}{
+		\input{static/0_declaration}
+	}{}
+	
+	\clearpage
+	
+	% Import both abstracts the german and english one.
+	% If you do not want both versions, comment out one of it.
+	% If you can speak both languages then write both.
+	\input{user_data/0_1_abstract_de}
+	
+	\input{user_data/0_2_abstract_en}
+	
+	\clearpage
+	
+	\tableofcontents
+	
+	\clearpage
+	
+	\mainmatter
+	
+	% Include the user_data files.
+	% If you need more files include them here.
+	\input{user_data/1_introduction}
+	\input{user_data/2_background}
+	\input{user_data/3_relatedwork}
+	% We could also put the background here!
+	%\input{user_data/2_background}
+	\input{user_data/4_methodology}
+	\input{user_data/5_approach}
+	\input{user_data/6_results}
+	\input{user_data/7_discussion}
+	% We could also put the related work here!
+	%\input{user_data/3_relatedwork}
+	\input{user_data/8_conclusion}
+	\input{user_data/9_futurework}
+	
+	% Include the list of figures, tables and listings.
+	\clearpage
+	\listoffigures
+	\addcontentsline{toc}{chapter}{\listfigurename}
+	
+	\clearpage
+	\listoftables
+	\addcontentsline{toc}{chapter}{\listtablename}
+	
+	\clearpage
+	\listoflistings
+	
+	% Include the glossary.
+	% If you do not want it comment it out here.
+	\clearpage
+	\glsaddall
+	\printglossary[style=super,type=\acronymtype]
+	
+	% Include the bibliography.
+	\printbibliography[heading=bibintoc]
+	
+	%\backmatter
+	
+	% If there is no appendix comment out the following lines
+	\appendix
+	\input{user_data/a_appendix_style}
+	\input{user_data/b_appendix_languages}
+	\input{user_data/c_appendix_latex}
+	\input{user_data/d_appendix_presentation}
+	\input{user_data/e_appendix_expose}
+	
 \end{document}
 
