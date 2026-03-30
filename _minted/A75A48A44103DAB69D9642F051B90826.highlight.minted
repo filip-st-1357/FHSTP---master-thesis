@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n+nc}{@article}\PYG{p}{\PYGZob{}}\PYG{n+nl}{turing\PYGZus{}halting\PYGZus{}prob}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{author}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}Turing, A. M.\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{title}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}On Computable Numbers, with an Application to the Entscheidungsproblem\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{year}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}1937\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{doi}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}10.1112/plms/s2\PYGZhy{}42.1.230\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{journal}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}Proceedings of the London Mathematical Society\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{volume}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}s2\PYGZhy{}42\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{number}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}1\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{publisher}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}Oxford University Press\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{issn}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}1460\PYGZhy{}244X\PYGZcb{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n+na}{pages}\PYG{+w}{ }\PYG{p}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZob{}230\PYGZhy{}\PYGZhy{}265\PYGZcb{}}\PYG{p}{,}
+\PYG{p}{\PYGZcb{}}
+\end{MintedVerbatim}

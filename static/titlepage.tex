@@ -1,0 +1,125 @@
+ 
+\definecolor{tuerkis}{rgb}{0.0,0.7,0.7}
+\definecolor{intensive-turquoise}{rgb}{0,0.31,0.59}
+
+\makeatletter
+\renewcommand{\maketitle}{\begin{titlepage}%
+{
+    \sffamily\thispagestyle{empty}
+
+    {
+        \vspace*{-27mm}
+        \makebox[1.01\linewidth][r]{%
+            \hspace{20cm}{%
+                \def\svgwidth{0.4\columnwidth}
+                \includesvg{static/logo_ustp_rgb_blau.svg}
+            }
+        }
+    }
+
+    \vspace*{1cm}
+    \begin{center}\bfseries\huge\expandafter{\@thesisTitle{}}\end{center}
+    \vspace*{-0.5cm}
+    \begin{center}\bfseries\Large\expandafter{\@thesisSubtitle{}}\end{center}%
+    \vspace*{0.5cm}%
+    \begin{center}\LARGE{\@thesisType{}}\end{center}%
+    \vspace*{0.2cm}%
+
+    \ifcurrentbaselanguage{German}{
+        \begin{center}\large{zur Erlangung des akademischen Grades}\end{center}%
+    }{}
+    \ifcurrentbaselanguage{English}{
+        \begin{center}\large{for attainment of the academic degree of}\end{center}%
+    }{}
+
+    \begin{center}\LARGE{\@thesisDegree{}}\end{center}%
+    \vspace{0.2mm}%
+
+    \ifcurrentbaselanguage{German}{
+        \begin{center}\large{eingereicht von}\end{center}%
+    }{}
+    \ifcurrentbaselanguage{English}{
+        \begin{center}\large{submitted by}\end{center}%
+    }{}
+
+    \vspace*{0.1cm}%
+    \begin{center}\LARGE{\@thesisAuthor{}\\\@thesisStudid{}}\end{center}
+
+    \footnotesize
+    \vspace*{.5cm}
+
+    \ifcurrentbaselanguage{German}{
+        \begin{flushleft}
+            im Rahmen des \\ 
+            Studienganges \@thesisStudy{} an der Hochschule für Angewandte Wissenschaften St.\ P\"olten
+        \end{flushleft}
+    }{}
+    \ifcurrentbaselanguage{English}{
+        \begin{flushleft}
+            in the \\ 
+            University Course \@thesisStudy{} at St.\ P\"olten University of Applied Sciences
+        \end{flushleft}
+    }{}
+
+    \vspace{0.3cm}
+
+    \ifcurrentbaselanguage{German}{
+    \begin{flushleft}
+            Betreuung \\
+            Betreuer/in: \@thesisSupervisor{} \\
+            Mitwirkung: \@thesisAssistance{}
+            %\small{der \institutsuni} \\
+        \end{flushleft}
+    }{}
+    \ifcurrentbaselanguage{English}{
+        \begin{flushleft}
+            Supervision \\
+            Advisor: \@thesisSupervisor{} \\
+            Assistance: \@thesisAssistance{}
+            %\small{der \institutsuni} \\
+        \end{flushleft}
+    }{}
+
+    \vspace*{0.8cm}
+
+%    {
+%        \centering
+%        \iflanguage{ngerman}{
+%            \begin{tabular}{ccc}
+%                St.\ P\"olten, \today & \underline{\hspace*{5cm}} & \underline{\hspace*{5cm}} \\
+%                & (Unterschrift Verfasser/in) & (Unterschrift Betreuer/in) \\
+%            \end{tabular}
+%        }{}
+%        \iflanguage{american}{
+%            \begin{tabular}{ccc}
+%                St.\ P\"olten, \today & \underline{\hspace*{5cm}} & \underline{\hspace*{5cm}} \\
+%                & (Signature author) & (Signature advisor) \\
+%            \end{tabular}
+%        }{}
+%    }
+
+
+    \enlargethispage{2\baselineskip}
+
+    \vfill
+
+
+    {
+        \centering
+        \sffamily\tiny{\mbox{%
+            \ifcurrentbaselanguage{German}{
+                Hochschule für Angewandte Wissenschaften St.\ P\"olten GmbH,  Campus-Platz 1, A-3100 St.\ P\"olten,%
+                T:\ +43 (2742) 313 228, F:\ +43 (2742) 313 228-339, E:\ csc@ustp.at, I:\ www.ustp.at%
+            }{}
+            \ifcurrentbaselanguage{English}{
+                University of Applied Sciences St.\ P\"olten,  Campus-Platz 1, A-3100 St.\ P\"olten,%
+                T:\ +43 (2742) 313 228, F:\ +43 (2742) 313 228-339, E:\ csc@ustp.at, I:\ www.ustp.at%
+            }{}
+        }}
+    }
+
+}\end{titlepage}
+}
+
+\makeatother
+
